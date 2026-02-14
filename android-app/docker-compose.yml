@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  builder:
+    build: .
+    volumes:
+      - ./output:/output
+    environment:
+      - ANDROID_HOME=/opt/android-sdk

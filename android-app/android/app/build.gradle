@@ -1,0 +1,35 @@
+apply plugin: "com.android.application"
+
+android {
+    compileSdkVersion 33
+    
+    defaultConfig {
+        applicationId "com.velu.fireapp"
+        minSdkVersion 21
+        targetSdkVersion 33
+        versionCode 1
+        versionName "1.0.0"
+    }
+    
+    signingConfigs {
+        release {
+            storeFile file('release.keystore')
+            storePassword 'velu123'
+            keyAlias 'velu-key'
+            keyPassword 'velu123'
+        }
+    }
+    
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    implementation 'com.facebook.react:react-native:+'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}

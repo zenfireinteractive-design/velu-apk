@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-14T15:35:43.060Z",
+  "database": {
+    "url": "",
+    "user": "",
+    "password": "",
+    "name": ""
+  },
+  "initialData": {
+    "Movie": [],
+    "TVShow": [],
+    "Episode": [],
+    "RadioStation": [],
+    "Profile": [
+      {
+        "name": "test",
+        "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200",
+        "avatar_color": "#2ed573",
+        "is_kids": false,
+        "id": "698a7976778e376c7d7db1b9",
+        "created_date": "2026-02-10T00:19:02.861000",
+        "updated_date": "2026-02-10T00:19:02.861000",
+        "created_by_id": "69896788bf67d1ef495fdab3",
+        "created_by": "mattcleaver2016@outlook.com",
+        "is_sample": false
+      },
+      {
+        "name": "Ghost",
+        "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200",
+        "avatar_color": "#5352ed",
+        "is_kids": false,
+        "id": "69890f49aaa58123cccdba3e",
+        "created_date": "2026-02-08T22:33:45.689000",
+        "updated_date": "2026-02-08T22:33:45.689000",
+        "created_by_id": "698909413c1349ba1ae693b2",
+        "created_by": "zenfireinteractive@gmail.com",
+        "is_sample": false
+      }
+    ],
+    "Channel": [],
+    "SiteSettings": [
+      {
+        "iptv_m3u_url": "https://iptv-org.github.io/iptv/index.m3u",
+        "iptv_m3u_content": "",
+        "omdb_api_key_encrypted": "EwYNRTpHB1E=",
+        "pin": "302849",
+        "id": "698966c8e69af1250ac8cc2d",
+        "created_date": "2026-02-09T04:47:04.022000",
+        "updated_date": "2026-02-12T05:24:38.334000",
+        "created_by_id": "698909413c1349ba1ae693b2",
+        "created_by": "zenfireinteractive@gmail.com",
+        "is_sample": false
+      }
+    ],
+    "WatchHistory": [
+      {
+        "last_watched": "2026-02-12T17:47:02.910Z",
+        "content_type": "movie",
+        "content_id": "698df20086df40e975b240ef",
+        "poster_url": "https://m.media-amazon.com/images/M/MV5BN2YxZGRjMzYtZjE1ZC00MDI0LThjZmQtZTZmMzVmMmQ2NzBmXkEyXkFqcGc@._V1_SX300.jpg",
+        "progress": 0,
+        "season": null,
+        "episode": null,
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "id": "698e0bfc3605492a38e9ae79",
+        "created_date": "2026-02-12T17:21:00.389000",
+        "updated_date": "2026-02-12T17:47:03.163000",
+        "created_by_id": "69896788bf67d1ef495fdab3",
+        "created_by": "mattcleaver2016@outlook.com",
+        "is_sample": false
+      }
+    ],
+    "IPTVPlaylist": []
+  }
+}
